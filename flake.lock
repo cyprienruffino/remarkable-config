@@ -99,11 +99,11 @@
         "vellum": "vellum"
       },
       "locked": {
-        "lastModified": 1797729805,
-        "narHash": "sha256-uJPkChb17HDDtu3FUStuVNKSbM+1ORTRsf2eZ5uXdV8=",
+        "lastModified": 1797766664,
+        "narHash": "sha256-0RNwq0ahnqBfp5qPs1E5PIUwgstdR+6Fw8YcwAEAUDc=",
         "ref": "refs/heads/master",
-        "rev": "a25f6131fabfc004d131edbb9759fea829568214",
-        "revCount": 14,
+        "rev": "66082e2ceb2d010f9a884d5ee5e534d816abac3f",
+        "revCount": 21,
         "type": "git",
         "url": "file:///home/cyprien/dev/reNix"
       },
