@@ -2,13 +2,11 @@
   description = "My reMarkable tablets (Paper Pro and Paper Pro Move), with reNix";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    reNix.url = "github:cyprienruffino/reNix";
+    # reNix's nixpkgs: what reNix's binary cache has builds for
+    nixpkgs.follows = "reNix/nixpkgs";
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    reNix = {
-      url = "github:cyprienruffino/reNix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -18,7 +16,7 @@
     # Verovio is a git submodule
     rescoreable = { url = "git+https://github.com/cyprienruffino/reScoreable?submodules=1"; flake = false; };
     recrossable = { url = "github:cyprienruffino/recrossable"; flake = false; };
-    rm-sdk = { url = "github:cyprienruffino/rm-sdk"; flake = false; };
+    xochitl-helpers = { url = "github:cyprienruffino/xochitl-helpers"; flake = false; };
     # reTerm, with its module (home/reterm)
     reterm = {
       url = "github:cyprienruffino/reTerm";

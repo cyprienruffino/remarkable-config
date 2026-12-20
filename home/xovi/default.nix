@@ -2,5 +2,5 @@
 { inputs, ... }:
 
 {
-  remarkable.xovi.extensions.rm-sdk.src = inputs.rm-sdk;
+  remarkable.xovi.extensions.xochitl-helpers.src = inputs.xochitl-helpers;
 }

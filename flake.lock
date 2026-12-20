@@ -3,11 +3,11 @@
     "dice": {
       "flake": false,
       "locked": {
-        "lastModified": 1797774387,
-        "narHash": "sha256-8qtUxGdET7TTEG9sLsVT9q9JZxUgz+saxDYNBjABVgQ=",
+        "lastModified": 1797779613,
+        "narHash": "sha256-sm8lNs8w/E1wHeSYZnPG73WAWHWFtfts/z/hjf4WmCU=",
         "owner": "cyprienruffino",
         "repo": "remarkable-dice",
-        "rev": "39a1c9ffb916615e7ba23458fe7d9f80995e5785",
+        "rev": "58b111daa0702d88f10815d7068adcf0465aed67",
         "type": "github"
       },
       "original": {
@@ -71,18 +71,16 @@
     },
     "reNix": {
       "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ],
+        "nixpkgs": "nixpkgs",
         "nixpkgs-qt": "nixpkgs-qt",
         "vellum": "vellum"
       },
       "locked": {
-        "lastModified": 1797774417,
-        "narHash": "sha256-9VaytcqienLe2Evjbm/OzCW+zuh9CMyL+sDseJ4fCz4=",
+        "lastModified": 1797779910,
+        "narHash": "sha256-u7/dZ46T2CJUvxlH+0VAJ6+r978h+/CUFxSAUJsBZeE=",
         "owner": "cyprienruffino",
         "repo": "reNix",
-        "rev": "6001310f1c56e01cc307493bb80dcf6eda69d4c6",
+        "rev": "90deb184567b7e2af334abda9cc28ed8b70b2a57",
         "type": "github"
       },
       "original": {
@@ -94,11 +92,11 @@
     "rechords": {
       "flake": false,
       "locked": {
-        "lastModified": 1797774382,
-        "narHash": "sha256-uob6J8etRBNP2Gjv5t64c0ovNDMNIfApiprlCCddFuo=",
+        "lastModified": 1797779614,
+        "narHash": "sha256-GOsU6T1ibxCRdfuWtyvmO53S004QpMaYsn2THS1veMU=",
         "owner": "cyprienruffino",
         "repo": "reChords",
-        "rev": "d25d8429381dc8a57f7a612d5c0843a00fd406cf",
+        "rev": "ed94826cf212bd7e804c173e69628f11ea9f7858",
         "type": "github"
       },
       "original": {
@@ -110,11 +108,11 @@
     "recrossable": {
       "flake": false,
       "locked": {
-        "lastModified": 1797774386,
-        "narHash": "sha256-bbiEH5/ZLn6WNwJPVnmbmfqkzvoJsRjsKppI83nhgqA=",
+        "lastModified": 1797778313,
+        "narHash": "sha256-dtO1HIw7sU6+eHKP059azfs339iDtFJzgiTcGdmkB/E=",
         "owner": "cyprienruffino",
         "repo": "recrossable",
-        "rev": "1813c04bb413c69fcfc4922ba6824859c16670a8",
+        "rev": "27277d277ac17cad3a22c04de4029d5fd32c8d9e",
         "type": "github"
       },
       "original": {
@@ -126,11 +124,11 @@
     "rescoreable": {
       "flake": false,
       "locked": {
-        "lastModified": 1797774383,
-        "narHash": "sha256-v1P1osCbDO79dfarvdo56GDqaNS6kAK2kXbHlClFIlw=",
+        "lastModified": 1797779616,
+        "narHash": "sha256-Xf8JngMJY4pr/0mYWSfUJ2+8VgnQ69v6Ca+avG82DPg=",
         "ref": "refs/heads/main",
-        "rev": "af9b9f0a3101c4fea0e393a6537f448a960587ce",
-        "revCount": 85,
+        "rev": "34c508e578ecab2eaf3ffa6675eeeed0fe6d0277",
+        "revCount": 87,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/cyprienruffino/reScoreable"
@@ -149,32 +147,16 @@
         "rmlib-paper-pro": "rmlib-paper-pro"
       },
       "locked": {
-        "lastModified": 1797774407,
-        "narHash": "sha256-KceAImk1LCYNzkuR3l+d1zVbMRs6svUnILUgEpQA1vg=",
+        "lastModified": 1797778316,
+        "narHash": "sha256-yEIUm4cdvnVlSiRYdFxUkdld58j+i2OEZrTNaxMKvwM=",
         "owner": "cyprienruffino",
         "repo": "reTerm",
-        "rev": "67120213a1013363901be1fbeb19fb96dfb8e460",
+        "rev": "2a4b7cd58ad759fa2f76c16ad11cc95d6523d2dd",
         "type": "github"
       },
       "original": {
         "owner": "cyprienruffino",
         "repo": "reTerm",
-        "type": "github"
-      }
-    },
-    "rm-sdk": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797774400,
-        "narHash": "sha256-bNJ3ckMedKJhonYXIxw0XK3K6um98L+HM6WzX+iBUyw=",
-        "owner": "cyprienruffino",
-        "repo": "rm-sdk",
-        "rev": "15d1275476b46337fae457656242cedf69c40d56",
-        "type": "github"
-      },
-      "original": {
-        "owner": "cyprienruffino",
-        "repo": "rm-sdk",
         "type": "github"
       }
     },
@@ -203,13 +185,16 @@
       "inputs": {
         "dice": "dice",
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs",
+        "nixpkgs": [
+          "reNix",
+          "nixpkgs"
+        ],
         "reNix": "reNix",
         "rechords": "rechords",
         "recrossable": "recrossable",
         "rescoreable": "rescoreable",
         "reterm": "reterm",
-        "rm-sdk": "rm-sdk"
+        "xochitl-helpers": "xochitl-helpers"
       }
     },
     "vellum": {
@@ -225,6 +210,22 @@
       "original": {
         "owner": "vellum-dev",
         "repo": "vellum",
+        "type": "github"
+      }
+    },
+    "xochitl-helpers": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797779771,
+        "narHash": "sha256-UvlyKXX37iUrruWWGNjXRiBGCZ/jsaaoSiwtIzmlsr0=",
+        "owner": "cyprienruffino",
+        "repo": "xochitl-helpers",
+        "rev": "181e135d803defd3ea54b462b13c2dccf195f8c1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cyprienruffino",
+        "repo": "xochitl-helpers",
         "type": "github"
       }
     }
