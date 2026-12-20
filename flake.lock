@@ -151,11 +151,11 @@
     "rescoreable": {
       "flake": false,
       "locked": {
-        "lastModified": 1797779616,
-        "narHash": "sha256-Xf8JngMJY4pr/0mYWSfUJ2+8VgnQ69v6Ca+avG82DPg=",
+        "lastModified": 1797783861,
+        "narHash": "sha256-YRGtOMZ4nSktWF6pzmriQdqGqjsJQk8GzL1C2kr8IdE=",
         "ref": "refs/heads/main",
-        "rev": "34c508e578ecab2eaf3ffa6675eeeed0fe6d0277",
-        "revCount": 87,
+        "rev": "c02e17117d8d33f39a23f7f24ce7a146059d8903",
+        "revCount": 88,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/cyprienruffino/reScoreable"
