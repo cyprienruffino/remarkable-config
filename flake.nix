@@ -8,8 +8,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     reNix = {
-      # reNix isn't published yet: the local checkout
-      url = "git+file:///home/cyprien/dev/reNix";
+      url = "github:cyprienruffino/reNix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
