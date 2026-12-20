@@ -11,12 +11,18 @@
     };
 
     # My apps (home/appload, home/xovi)
-    dice = { url = "github:cyprienruffino/remarkable-dice"; flake = false; };
-    rechords = { url = "github:cyprienruffino/reChords"; flake = false; };
+    dice = { url = "git+https://github.com/cyprienruffino/remarkable-dice?submodules=1"; flake = false; };
+    rechords = { url = "git+https://github.com/cyprienruffino/reChords?submodules=1"; flake = false; };
     # Verovio is a git submodule
     rescoreable = { url = "git+https://github.com/cyprienruffino/reScoreable?submodules=1"; flake = false; };
     recrossable = { url = "github:cyprienruffino/recrossable"; flake = false; };
     xochitl-helpers = { url = "github:cyprienruffino/xochitl-helpers"; flake = false; };
+    # The PC's tools, and appload-run for the tablet
+    remarkable-tools = {
+      url = "github:cyprienruffino/remarkable-tools";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.xochitl-helpers.follows = "xochitl-helpers";
+    };
     # reTerm, with its module (home/reterm)
     reterm = {
       url = "github:cyprienruffino/reTerm";

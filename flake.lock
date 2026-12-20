@@ -3,17 +3,19 @@
     "dice": {
       "flake": false,
       "locked": {
-        "lastModified": 1797779613,
-        "narHash": "sha256-sm8lNs8w/E1wHeSYZnPG73WAWHWFtfts/z/hjf4WmCU=",
-        "owner": "cyprienruffino",
-        "repo": "remarkable-dice",
-        "rev": "58b111daa0702d88f10815d7068adcf0465aed67",
-        "type": "github"
+        "lastModified": 1797783858,
+        "narHash": "sha256-XC6HoHUPvyGFKA96Fn/JYLxLhjB5n+Ssz8WlY9l9Y1k=",
+        "ref": "refs/heads/main",
+        "rev": "b726d3240c9aa687d273b04f97cbbeafcf0ce666",
+        "revCount": 22,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/cyprienruffino/remarkable-dice"
       },
       "original": {
-        "owner": "cyprienruffino",
-        "repo": "remarkable-dice",
-        "type": "github"
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/cyprienruffino/remarkable-dice"
       }
     },
     "home-manager": {
@@ -92,17 +94,19 @@
     "rechords": {
       "flake": false,
       "locked": {
-        "lastModified": 1797779614,
-        "narHash": "sha256-GOsU6T1ibxCRdfuWtyvmO53S004QpMaYsn2THS1veMU=",
-        "owner": "cyprienruffino",
-        "repo": "reChords",
-        "rev": "ed94826cf212bd7e804c173e69628f11ea9f7858",
-        "type": "github"
+        "lastModified": 1797783860,
+        "narHash": "sha256-ZGNW5IrpCnXre4tb2RHr116EtWZdOVCNhTQ2Jyc1Q+I=",
+        "ref": "refs/heads/master",
+        "rev": "e5cd9dd1d4bce514b947650dd37e4f1a6463a7f1",
+        "revCount": 7,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/cyprienruffino/reChords"
       },
       "original": {
-        "owner": "cyprienruffino",
-        "repo": "reChords",
-        "type": "github"
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/cyprienruffino/reChords"
       }
     },
     "recrossable": {
@@ -118,6 +122,29 @@
       "original": {
         "owner": "cyprienruffino",
         "repo": "recrossable",
+        "type": "github"
+      }
+    },
+    "remarkable-tools": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "xochitl-helpers": [
+          "xochitl-helpers"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797783995,
+        "narHash": "sha256-dMirRL8U8oQa3kN1e0GrTwQt4BXMUgv9aqAkZvtNeRw=",
+        "owner": "cyprienruffino",
+        "repo": "remarkable-tools",
+        "rev": "f3c40683ae6a877142e5c3872b00ad646d48b727",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cyprienruffino",
+        "repo": "remarkable-tools",
         "type": "github"
       }
     },
@@ -192,6 +219,7 @@
         "reNix": "reNix",
         "rechords": "rechords",
         "recrossable": "recrossable",
+        "remarkable-tools": "remarkable-tools",
         "rescoreable": "rescoreable",
         "reterm": "reterm",
         "xochitl-helpers": "xochitl-helpers"

@@ -1,5 +1,5 @@
 # The Paper Pro (imx8mm-ferrari): what only it has
-{ pkgs, ... }:
+{ config, inputs, pkgs, ... }:
 
 {
   # To work on the tablet itself: git and OpenSSH (instead of Dropbear's
@@ -14,5 +14,8 @@
     ninja
     pkg-config
     gdb
+    # Runs AppLoad apps off-screen, to test them (from remarkable-tools)
+    config.remarkable.packages.appload-run.package
   ];
+  remarkable.packages = inputs.remarkable-tools.renixPackages;
 }
