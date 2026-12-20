@@ -11,18 +11,31 @@
       url = "github:cyprienruffino/reNix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    # My apps (home/appload, home/xovi)
+    dice = { url = "github:cyprienruffino/remarkable-dice"; flake = false; };
+    rechords = { url = "github:cyprienruffino/reChords"; flake = false; };
+    # Verovio is a git submodule
+    rescoreable = { url = "git+https://github.com/cyprienruffino/reScoreable?submodules=1"; flake = false; };
+    recrossable = { url = "github:cyprienruffino/recrossable"; flake = false; };
+    rm-sdk = { url = "github:cyprienruffino/rm-sdk"; flake = false; };
+    # reTerm, with its module (home/reterm)
+    reterm = {
+      url = "github:cyprienruffino/reTerm";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { nixpkgs, home-manager, reNix, ... }:
+  outputs = { nixpkgs, home-manager, reNix, reterm, ... }@inputs:
     let
       pkgs = nixpkgs.legacyPackages.aarch64-linux;
 
-      # A tablet's configuration: reNix's modules, everything in home/, and
-      # the tablet's own modules
+      # A tablet's configuration: reNix's modules, reTerm's, everything in
+      # home/, and the tablet's own modules
       tablet = modules: home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
-        extraSpecialArgs = { inherit reNix; };
-        modules = [ reNix.homeModules.default ./home ] ++ modules;
+        extraSpecialArgs = { inherit reNix inputs; };
+        modules = [ reNix.homeModules.default reterm.homeModules.default ./home ] ++ modules;
       };
     in
     {

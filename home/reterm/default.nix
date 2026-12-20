@@ -1,4 +1,4 @@
-# reTerm, the terminal
+# reTerm, the terminal (its module comes from its flake: flake.nix)
 { ... }:
 
 {

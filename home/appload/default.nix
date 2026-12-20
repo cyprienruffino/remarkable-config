@@ -1,11 +1,11 @@
-# AppLoad apps, from reNix
-{ ... }:
+# AppLoad apps, built by reNix from their sources (flake.nix's inputs)
+{ inputs, ... }:
 
 {
   remarkable.appload.apps = {
-    dice.enable = true;
-    rechords.enable = true;
-    rescoreable.enable = true;
-    recrossable.enable = true;
+    dice.src = inputs.dice;
+    rechords.src = inputs.rechords;
+    rescoreable.src = inputs.rescoreable;
+    recrossable.src = inputs.recrossable;
   };
 }
