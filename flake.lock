@@ -84,11 +84,11 @@
         "vellum": "vellum"
       },
       "locked": {
-        "lastModified": 1797770700,
-        "narHash": "sha256-QLTJ1OtuB6Ef2MAET83HditOIvwUo/euVwlNrrDSro8=",
+        "lastModified": 1797771428,
+        "narHash": "sha256-E1+GCLZmhgVpO8vBkXIqGbuy+jKEUeHSEzs8sUHzwz8=",
         "ref": "refs/heads/master",
-        "rev": "cfd5d7aec91dac9607301b2686e2243bf36533f8",
-        "revCount": 23,
+        "rev": "1dc7b9189298871a6003a7623a851826070cae8e",
+        "revCount": 24,
         "type": "git",
         "url": "file:///home/cyprien/dev/reNix"
       },
@@ -150,11 +150,11 @@
     "reterm": {
       "flake": false,
       "locked": {
-        "lastModified": 1797770700,
-        "narHash": "sha256-LA3GU5wbqnEFnwAD4zfu07K/I66fPAqeHCqK2wdrPno=",
+        "lastModified": 1797771428,
+        "narHash": "sha256-adjUfQkOnXOE6wln6BmLUMf/cWPtL5Btr+uR+/u43XY=",
         "ref": "refs/heads/master",
-        "rev": "427e1af7c5a3d0836d88e5415106847f595f7f97",
-        "revCount": 249,
+        "rev": "7ef2aa4b11f520c7af0d87bf297614d586219ef6",
+        "revCount": 250,
         "type": "git",
         "url": "file:///home/cyprien/dev/reTerm"
       },
