@@ -2,4 +2,12 @@
 { ... }:
 
 {
+  remarkable.xovi = {
+    extensions = {
+      qt-command-executor = { };
+      rm-stylus = { };
+      rm-pdfium = { };
+    };
+    patches = [ "bluetooth-settings" "ghostbuster" ];
+  };
 }

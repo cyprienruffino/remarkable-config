@@ -14,8 +14,12 @@
     ninja
     pkg-config
     gdb
+    micro
     # Runs AppLoad apps off-screen, to test them (from remarkable-tools)
     config.remarkable.packages.appload-run.package
   ];
   remarkable.packages = inputs.remarkable-tools.renixPackages;
+
+  # A terminal inside xochitl
+  remarkable.xovi.extensions.literm = { };
 }
