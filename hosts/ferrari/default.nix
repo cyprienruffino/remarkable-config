@@ -15,12 +15,12 @@
     pkg-config
     gdb
     micro
-    # Runs AppLoad apps off-screen, to test them (from remarkable-appload-devtools)
+    # Runs AppLoad apps off-screen, to test them (from renix-devtools)
     config.remarkable.packages.appload-run.package
     # From nixpkgs-unstable, which follows its releases closely
     pkgsUnstable.claude-code
   ];
-  remarkable.packages = inputs.remarkable-appload-devtools.renixPackages;
+  remarkable.packages = inputs.renix-devtools.renixPackages;
 
   # Claude Code's instructions about this tablet (AGENTS.md), and its
   # settings

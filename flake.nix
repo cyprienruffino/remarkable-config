@@ -23,8 +23,8 @@
     remarkable-templates = { url = "github:cyprienruffino/remarkable-templates"; flake = false; };
     xochitl-helpers = { url = "github:cyprienruffino/xochitl-helpers"; flake = false; };
     # The PC's tools, and appload-run for the tablet
-    remarkable-appload-devtools = {
-      url = "github:cyprienruffino/remarkable-appload-devtools";
+    renix-devtools = {
+      url = "github:cyprienruffino/reNix-devtools";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.xochitl-helpers.follows = "xochitl-helpers";
     };
