@@ -1,8 +1,7 @@
 # This machine: a reMarkable tablet
 
 You are running on the tablet itself, as root: a reMarkable Paper Pro
-("Ferrari", 1620×2160) or Paper Pro Move ("Chiappa", 954×1696), whichever
-`/sys/devices/soc0/machine` names. The user reaches you over SSH or from
+("Ferrari", 1620×2160 screen). The user reaches you over SSH or from
 reTerm, a terminal on the tablet's e-ink screen.
 
 ## Hardware and system
