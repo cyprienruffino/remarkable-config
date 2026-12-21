@@ -18,7 +18,7 @@ On both tablets:
 - xovi with tripletap, and the extensions AppLoad, qt-resource-rebuilder,
   framebuffer-spy, xovi-message-broker, rm-shot and
   [xochitl-helpers](https://github.com/cyprienruffino/xochitl-helpers);
-- the SSH keys allowed to log in, and the shell's time zone.
+- the shell's time zone.
 
 On the Paper Pro, a development machine: git, OpenSSH, a C/C++ toolchain,
 Claude Code (from nixpkgs-unstable) with instructions about the tablet

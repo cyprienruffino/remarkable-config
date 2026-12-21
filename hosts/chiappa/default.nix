@@ -30,8 +30,4 @@ in
     ".claude/AGENTS.md".source = ./AGENTS.md;
     ".claude/CLAUDE.md".text = "@AGENTS.md\n";
   };
-
-  ssh.authorizedKeys = [
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKERGEA1KJk8vQxl+FQLUXRTBjbSlUNJg0aPogFDMF2q cyprien@nixos"
-  ];
 }
