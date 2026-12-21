@@ -59,8 +59,8 @@ There is no X11 or Wayland: graphical apps go through AppLoad (below).
 - xovi loads extensions into xochitl: `~/xovi/extensions.d/`. After a
   reboot it's started with `~/xovi/start`, or by pressing the power button
   three times (tripletap). On this tablet, xovi also adds the user's
-  notebook templates, and two QML patches (bluetooth-settings,
-  ghostbuster) change xochitl's interface.
+  notebook templates, and three QML patches (bluetooth-settings,
+  ghostbuster, quicksettings-clock-serif) change xochitl's interface.
 - AppLoad (a xovi extension) runs the user's apps, in
   `~/xovi/exthome/appload/<app>/`. Its menu's Reload button picks up new
   or changed apps. reTerm (`reterm`), the terminal, is one.

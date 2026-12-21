@@ -93,11 +93,11 @@
         "nixpkgs-qt": "nixpkgs-qt"
       },
       "locked": {
-        "lastModified": 1797887000,
-        "narHash": "sha256-dYdlw3NhWUxnuersqm8zXRo6boM5h/Xe28rJfJ0lXPY=",
+        "lastModified": 1797892596,
+        "narHash": "sha256-870MJVNHvpBT8kV5qOaqT+5e6U8VL5sQXAW1w9Rrqb0=",
         "owner": "cyprienruffino",
         "repo": "reNix",
-        "rev": "a22122913bc764d99b5bf13f988d37940edf3a34",
+        "rev": "e8693d1a86a800060f18d6a65c1131caa64b741d",
         "type": "github"
       },
       "original": {

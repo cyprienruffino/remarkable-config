@@ -18,6 +18,8 @@ On both tablets:
 - xovi with tripletap, and the extensions AppLoad, qt-resource-rebuilder,
   framebuffer-spy, xovi-message-broker, rm-shot and
   [xochitl-helpers](https://github.com/cyprienruffino/xochitl-helpers);
+- the quicksettings-clock-serif QML patch, a clock in the quick settings
+  menu;
 - the shell's time zone.
 
 On the Paper Pro, a development machine: git, OpenSSH, a C/C++ toolchain,
