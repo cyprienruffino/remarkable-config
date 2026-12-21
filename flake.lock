@@ -3,11 +3,11 @@
     "dice": {
       "flake": false,
       "locked": {
-        "lastModified": 1797783858,
-        "narHash": "sha256-XC6HoHUPvyGFKA96Fn/JYLxLhjB5n+Ssz8WlY9l9Y1k=",
+        "lastModified": 1797879294,
+        "narHash": "sha256-RRaXn+g3oW12nrBqfGv/cclrcVBWMsAS7/rM4811HbA=",
         "ref": "refs/heads/main",
-        "rev": "b726d3240c9aa687d273b04f97cbbeafcf0ce666",
-        "revCount": 22,
+        "rev": "5da8035020ba5a9cd9a9fe01faaaf70667800a8a",
+        "revCount": 28,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/cyprienruffino/remarkable-dice"
@@ -93,11 +93,11 @@
         "nixpkgs-qt": "nixpkgs-qt"
       },
       "locked": {
-        "lastModified": 1797867383,
-        "narHash": "sha256-c9Tm2M8oPjJrmNhUD0+B+bSZRrkCmaYLD93O2bQabNI=",
+        "lastModified": 1797872486,
+        "narHash": "sha256-MuiMUVjhbI3k4yV+WBHrQq5ZzD1P35LkaRxxO+WkCjg=",
         "owner": "cyprienruffino",
         "repo": "reNix",
-        "rev": "d25917a23ef934101d403a8e1d7fe86bd8e03d28",
+        "rev": "ec9babc055bede06e2a40534edf316e06b755911",
         "type": "github"
       },
       "original": {
@@ -109,11 +109,11 @@
     "rechords": {
       "flake": false,
       "locked": {
-        "lastModified": 1797783860,
-        "narHash": "sha256-ZGNW5IrpCnXre4tb2RHr116EtWZdOVCNhTQ2Jyc1Q+I=",
+        "lastModified": 1797879296,
+        "narHash": "sha256-D1tZpUetejfscAK6kPeczgHzjLL4z/IFhpS0exXjwdw=",
         "ref": "refs/heads/master",
-        "rev": "e5cd9dd1d4bce514b947650dd37e4f1a6463a7f1",
-        "revCount": 7,
+        "rev": "c1bccd52052eb1d5ae783cadc66a2275aa50a073",
+        "revCount": 13,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/cyprienruffino/reChords"
@@ -127,11 +127,11 @@
     "recrossable": {
       "flake": false,
       "locked": {
-        "lastModified": 1797778313,
-        "narHash": "sha256-dtO1HIw7sU6+eHKP059azfs339iDtFJzgiTcGdmkB/E=",
+        "lastModified": 1797879297,
+        "narHash": "sha256-rA4etTq0QXQGuqm0rlQaBdTVMiwdk5txRpJ5KNtYm3M=",
         "owner": "cyprienruffino",
         "repo": "recrossable",
-        "rev": "27277d277ac17cad3a22c04de4029d5fd32c8d9e",
+        "rev": "ced38ef7333e56d912beae67809f31af704aae7f",
         "type": "github"
       },
       "original": {
@@ -143,11 +143,11 @@
     "remarkable-templates": {
       "flake": false,
       "locked": {
-        "lastModified": 1797867385,
-        "narHash": "sha256-cLgbLR0f07WDMdOso/XDg24fKWAoM9Bj5Ay5uAJ6tH0=",
+        "lastModified": 1797867988,
+        "narHash": "sha256-gSnCH/uyq5Ajt4y5Ml22Tegpedst186NyHO09I2L65U=",
         "owner": "cyprienruffino",
         "repo": "remarkable-templates",
-        "rev": "e5a58cbf36d2b5a105b0df0879644fa8079ab7a9",
+        "rev": "3f15f8a48806346c689fc47177dad13c3270f9b7",
         "type": "github"
       },
       "original": {
@@ -166,11 +166,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797872443,
-        "narHash": "sha256-tbPwZjoIHdCpBbMkyivPCm50jeHN2LbByqqK/C55zgI=",
+        "lastModified": 1797879292,
+        "narHash": "sha256-Xu8BS6P0C93zbOZ6rKGmvzoL60RLMva69ocFna4M93E=",
         "owner": "cyprienruffino",
         "repo": "reNix-devtools",
-        "rev": "cbd0cc3574b856780d70fd636632d00f5dbf167f",
+        "rev": "3a03ebe7773a7a22c15f6d1d62928eba23b3f699",
         "type": "github"
       },
       "original": {
@@ -182,11 +182,11 @@
     "rescoreable": {
       "flake": false,
       "locked": {
-        "lastModified": 1797783861,
-        "narHash": "sha256-YRGtOMZ4nSktWF6pzmriQdqGqjsJQk8GzL1C2kr8IdE=",
+        "lastModified": 1797879324,
+        "narHash": "sha256-rBXC1S4FEpg1CyVOJVreiX/6cQGL8ef50YAZlz5p5s0=",
         "ref": "refs/heads/main",
-        "rev": "c02e17117d8d33f39a23f7f24ce7a146059d8903",
-        "revCount": 88,
+        "rev": "45ac9e1c395a5e4cd3a4768436c175aaa8e5b4e3",
+        "revCount": 96,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/cyprienruffino/reScoreable"
@@ -262,11 +262,11 @@
     "sudoku": {
       "flake": false,
       "locked": {
-        "lastModified": 1797867397,
-        "narHash": "sha256-BbO8viRg5CX3Xp7rXGmFT1LRQvljtyVtBKlLHkMYgGM=",
+        "lastModified": 1797879299,
+        "narHash": "sha256-h0Jifye+iq918UZB3BmycIWfHaN4FvRXnugeVPQkL2M=",
         "owner": "cyprienruffino",
         "repo": "reSudoku",
-        "rev": "7792eb19b9cb9592c0f2378e1aff729764373c92",
+        "rev": "2519ca1b11aa600c3502623c63dfb08b24286f15",
         "type": "github"
       },
       "original": {
@@ -278,11 +278,11 @@
     "xochitl-helpers": {
       "flake": false,
       "locked": {
-        "lastModified": 1797779771,
-        "narHash": "sha256-UvlyKXX37iUrruWWGNjXRiBGCZ/jsaaoSiwtIzmlsr0=",
+        "lastModified": 1797873779,
+        "narHash": "sha256-SuO6PZZWUS+SDCvh/PdsCc7ZJQjPPEJrxzSxwsvda58=",
         "owner": "cyprienruffino",
         "repo": "xochitl-helpers",
-        "rev": "181e135d803defd3ea54b462b13c2dccf195f8c1",
+        "rev": "66f0e1b39391c38788ea183a4c4359db2cc2ca84",
         "type": "github"
       },
       "original": {
