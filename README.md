@@ -24,7 +24,7 @@ On the Paper Pro, a development machine: git, OpenSSH, a C/C++ toolchain,
 Claude Code (from nixpkgs-unstable) with instructions about the tablet
 ([AGENTS.md](hosts/ferrari/AGENTS.md)),
 `appload-run` from
-[remarkable-tools](https://github.com/cyprienruffino/remarkable-tools), and
+[remarkable-appload-devtools](https://github.com/cyprienruffino/remarkable-appload-devtools), and
 literm.
 
 On the Paper Pro Move: the rm-stylus, rm-pdfium and qt-command-executor

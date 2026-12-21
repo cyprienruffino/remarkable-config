@@ -140,6 +140,29 @@
         "type": "github"
       }
     },
+    "remarkable-appload-devtools": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "xochitl-helpers": [
+          "xochitl-helpers"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797868691,
+        "narHash": "sha256-rX4pOIIRdKAPVwW4S3WtZB3xInkYg0RIK5TIOjhTbbk=",
+        "owner": "cyprienruffino",
+        "repo": "remarkable-appload-devtools",
+        "rev": "d2713168508cbdf8693b58d829462ceee389d7b3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cyprienruffino",
+        "repo": "remarkable-appload-devtools",
+        "type": "github"
+      }
+    },
     "remarkable-templates": {
       "flake": false,
       "locked": {
@@ -153,29 +176,6 @@
       "original": {
         "owner": "cyprienruffino",
         "repo": "remarkable-templates",
-        "type": "github"
-      }
-    },
-    "remarkable-tools": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "xochitl-helpers": [
-          "xochitl-helpers"
-        ]
-      },
-      "locked": {
-        "lastModified": 1797868553,
-        "narHash": "sha256-gKNFGEM196TBhKbSQTHBiXmD+P/pEquX7qFeKf0yDZo=",
-        "owner": "cyprienruffino",
-        "repo": "remarkable-tools",
-        "rev": "e077417ef2e57746cc355f5e786365e78af24604",
-        "type": "github"
-      },
-      "original": {
-        "owner": "cyprienruffino",
-        "repo": "remarkable-tools",
         "type": "github"
       }
     },
@@ -251,8 +251,8 @@
         "reNix": "reNix",
         "rechords": "rechords",
         "recrossable": "recrossable",
+        "remarkable-appload-devtools": "remarkable-appload-devtools",
         "remarkable-templates": "remarkable-templates",
-        "remarkable-tools": "remarkable-tools",
         "rescoreable": "rescoreable",
         "reterm": "reterm",
         "sudoku": "sudoku",
