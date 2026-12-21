@@ -166,11 +166,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797867804,
-        "narHash": "sha256-bCn8h21+eEK6m+WQsb7VAU4dW8qG+DGD4Rn3B3yTN+g=",
+        "lastModified": 1797868553,
+        "narHash": "sha256-gKNFGEM196TBhKbSQTHBiXmD+P/pEquX7qFeKf0yDZo=",
         "owner": "cyprienruffino",
         "repo": "remarkable-tools",
-        "rev": "5b0f732313a9460679de52b3625ed61e04dd9074",
+        "rev": "e077417ef2e57746cc355f5e786365e78af24604",
         "type": "github"
       },
       "original": {
