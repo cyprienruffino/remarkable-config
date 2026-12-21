@@ -77,11 +77,11 @@
         "nixpkgs-qt": "nixpkgs-qt"
       },
       "locked": {
-        "lastModified": 1797861475,
-        "narHash": "sha256-4iRYzYpGnfPV/Gj5KqJFxhUivXT7jZCDNPTyzZgXf+w=",
+        "lastModified": 1797862218,
+        "narHash": "sha256-GBy8ZYTFmjbFMQ8GIqsB2bAO3Ihc2UgmscraCQRnLEI=",
         "owner": "cyprienruffino",
         "repo": "reNix",
-        "rev": "ccdb236fb82463651a3e0622b48fc339d26e9fa9",
+        "rev": "963a1cf6a2bf968b395f273fb05b2cb4a8f8fac8",
         "type": "github"
       },
       "original": {
@@ -173,11 +173,11 @@
         "rmlib-paper-pro": "rmlib-paper-pro"
       },
       "locked": {
-        "lastModified": 1797778316,
-        "narHash": "sha256-yEIUm4cdvnVlSiRYdFxUkdld58j+i2OEZrTNaxMKvwM=",
+        "lastModified": 1797862217,
+        "narHash": "sha256-LeZSGxFkDAt8hP42ml4/PAIsVSSYUZgvNqZ+1NMLvSA=",
         "owner": "cyprienruffino",
         "repo": "reTerm",
-        "rev": "2a4b7cd58ad759fa2f76c16ad11cc95d6523d2dd",
+        "rev": "94a9c764c0f776fd984aa33a0565d9be383b5f29",
         "type": "github"
       },
       "original": {
