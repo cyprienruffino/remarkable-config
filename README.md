@@ -22,10 +22,8 @@ On both tablets:
 
 On the Paper Pro, a development machine: git, OpenSSH, a C/C++ toolchain,
 Claude Code (from nixpkgs-unstable) with instructions about the tablet
-([AGENTS.md](hosts/ferrari/AGENTS.md)),
-`appload-run` from
-[renix-devtools](https://github.com/cyprienruffino/reNix-devtools), and
-literm.
+([AGENTS.md](hosts/ferrari/AGENTS.md)), and `appload-run` from
+[reNix-devtools](https://github.com/cyprienruffino/reNix-devtools).
 
 On the Paper Pro Move: the rm-stylus, rm-pdfium and qt-command-executor
 extensions, the bluetooth-settings and ghostbuster QML patches, and my
