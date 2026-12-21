@@ -1,15 +1,57 @@
 # My reMarkable tablets
 
-The home-manager configuration of my Paper Pro and Paper Pro Move, with
-[reNix](https://github.com/cyprienruffino/reNix).
+The configuration of my reMarkable Paper Pro and Paper Pro Move, with
+[reNix](https://github.com/cyprienruffino/reNix): everything added to the
+tablets beyond reMarkable's own software, from Nix. It can serve as an
+example of a reNix configuration.
 
-- `home/`: what both tablets have, one module per folder.
-- `hosts/<tablet>/`: what only one has.
+## What's in it
 
-On a tablet: `home-manager switch --flake .`. The apps come ready-made from
-reNix's binary cache, which CI fills from each app's repo, once `nix flake
-update` has locked their latest commits.
+On both tablets:
 
-From the PC: `nix run github:cyprienruffino/reNix#deploy -- --host root@<tablet>`
-(`root@10.11.99.1` over USB) switches the tablet too, and cross-compiles the
-packages marked `deploy = true` (none for now) on the PC.
+- AppLoad apps: [Dice & Life](https://github.com/cyprienruffino/remarkable-dice),
+  [reChords](https://github.com/cyprienruffino/reChords),
+  [reScoreable](https://github.com/cyprienruffino/reScoreable),
+  [reCrossable](https://github.com/cyprienruffino/recrossable),
+  [Sudoku](https://github.com/cyprienruffino/reSudoku) and
+  [reTerm](https://github.com/cyprienruffino/reTerm), with its settings;
+- xovi with tripletap, and the extensions AppLoad, qt-resource-rebuilder,
+  framebuffer-spy, xovi-message-broker, rm-shot and
+  [xochitl-helpers](https://github.com/cyprienruffino/xochitl-helpers);
+- the SSH keys allowed to log in, and the shell's time zone.
+
+On the Paper Pro, a development machine: git, OpenSSH, a C/C++ toolchain,
+Claude Code (from nixpkgs-unstable) with instructions about the tablet
+([AGENTS.md](hosts/ferrari/AGENTS.md)),
+`appload-run` from
+[remarkable-tools](https://github.com/cyprienruffino/remarkable-tools), and
+literm.
+
+On the Paper Pro Move: the rm-stylus, rm-pdfium and qt-command-executor
+extensions, the bluetooth-settings and ghostbuster QML patches, and my
+[notebook templates](https://github.com/cyprienruffino/remarkable-templates).
+
+## Layout
+
+- [flake.nix](flake.nix): the inputs (reNix, home-manager, the apps'
+  repositories) and one configuration per tablet, by hostname.
+- [home/](home): what both tablets have, a module per folder.
+- [hosts/](hosts): what only one has, by its hostname's codename
+  (`ferrari` is the Paper Pro, `chiappa` the Move).
+
+## Using it
+
+On a tablet, from a checkout:
+
+```sh
+home-manager switch --flake .
+```
+
+or from a PC:
+
+```sh
+nix run github:cyprienruffino/reNix#deploy -- --host root@10.11.99.1 --config .
+```
+
+The packages come ready-made from reNix's binary cache once `nix flake
+update` has locked the repositories' latest commits.

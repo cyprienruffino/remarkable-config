@@ -22,6 +22,14 @@
   ];
   remarkable.packages = inputs.remarkable-tools.renixPackages;
 
+  # Claude Code's instructions about this tablet (AGENTS.md), and its
+  # settings
+  home.file = {
+    ".claude/AGENTS.md".source = ./AGENTS.md;
+    ".claude/CLAUDE.md".text = "@AGENTS.md\n";
+    ".claude/settings.json".text = builtins.toJSON { theme = "auto"; };
+  };
+
   programs.git = {
     enable = true;
     settings = {
