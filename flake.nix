@@ -5,6 +5,8 @@
     reNix.url = "github:cyprienruffino/reNix";
     # reNix's nixpkgs: what reNix's binary cache has builds for
     nixpkgs.follows = "reNix/nixpkgs";
+    # For what must be recent (Claude Code): pkgsUnstable
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -16,6 +18,9 @@
     # Verovio is a git submodule
     rescoreable = { url = "git+https://github.com/cyprienruffino/reScoreable?submodules=1"; flake = false; };
     recrossable = { url = "github:cyprienruffino/recrossable"; flake = false; };
+    sudoku = { url = "github:cyprienruffino/reSudoku"; flake = false; };
+    # Notebook templates (hosts/chiappa)
+    remarkable-templates = { url = "github:cyprienruffino/remarkable-templates"; flake = false; };
     xochitl-helpers = { url = "github:cyprienruffino/xochitl-helpers"; flake = false; };
     # The PC's tools, and appload-run for the tablet
     remarkable-tools = {
@@ -30,15 +35,19 @@
     };
   };
 
-  outputs = { nixpkgs, home-manager, reNix, reterm, ... }@inputs:
+  outputs = { nixpkgs, nixpkgs-unstable, home-manager, reNix, reterm, ... }@inputs:
     let
       pkgs = nixpkgs.legacyPackages.aarch64-linux;
+      pkgsUnstable = import nixpkgs-unstable {
+        system = "aarch64-linux";
+        config.allowUnfreePredicate = pkg: nixpkgs.lib.getName pkg == "claude-code";
+      };
 
       # A tablet's configuration: reNix's modules, reTerm's, everything in
       # home/, and the tablet's own modules
       tablet = modules: home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
-        extraSpecialArgs = { inherit reNix inputs; };
+        extraSpecialArgs = { inherit reNix inputs pkgsUnstable; };
         modules = [ reNix.homeModules.default reterm.homeModules.default ./home ] ++ modules;
       };
     in

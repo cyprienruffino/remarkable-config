@@ -7,5 +7,6 @@
     rechords.src = inputs.rechords;
     rescoreable.src = inputs.rescoreable;
     recrossable.src = inputs.recrossable;
+    sudoku.src = inputs.sudoku;
   };
 }
