@@ -94,11 +94,11 @@
         "vellum": "vellum"
       },
       "locked": {
-        "lastModified": 1797900654,
-        "narHash": "sha256-nZLYzkVyGsBxbATbKkX53meerXkRDw2Y5lN8woGCFsQ=",
+        "lastModified": 1797908375,
+        "narHash": "sha256-YOPx+JA0YWpox2K5ujya7CtFbjRrgft77HRmrROua6M=",
         "owner": "cyprienruffino",
         "repo": "reNix",
-        "rev": "32da2e0b513b68a7e23d0dfb0f35566ecdab2b8c",
+        "rev": "ea07aea53de576d34b3c2b13993f1c19de354ec7",
         "type": "github"
       },
       "original": {
@@ -110,11 +110,11 @@
     "rechords": {
       "flake": false,
       "locked": {
-        "lastModified": 1797879296,
-        "narHash": "sha256-D1tZpUetejfscAK6kPeczgHzjLL4z/IFhpS0exXjwdw=",
+        "lastModified": 1797902470,
+        "narHash": "sha256-BYJflZdLEL+nXf6oQQG8yqpw8ZnNa6dsXve48hA8eK0=",
         "ref": "refs/heads/master",
-        "rev": "c1bccd52052eb1d5ae783cadc66a2275aa50a073",
-        "revCount": 13,
+        "rev": "cca8cf06ee28aef46bace136f09df2f90fd62551",
+        "revCount": 14,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/cyprienruffino/reChords"
