@@ -125,19 +125,19 @@
         "url": "https://github.com/cyprienruffino/reChords"
       }
     },
-    "recrossable": {
+    "recrosswords": {
       "flake": false,
       "locked": {
-        "lastModified": 1797879297,
-        "narHash": "sha256-rA4etTq0QXQGuqm0rlQaBdTVMiwdk5txRpJ5KNtYm3M=",
+        "lastModified": 1797902453,
+        "narHash": "sha256-4HiAtJI3p1MRqSfoESM5VQ+DokLUXZeTytFfZq7jh6w=",
         "owner": "cyprienruffino",
-        "repo": "recrossable",
-        "rev": "ced38ef7333e56d912beae67809f31af704aae7f",
+        "repo": "reCrosswords",
+        "rev": "f8df5f879c0866aaf5ff807652d3b5aa0ffb3ce9",
         "type": "github"
       },
       "original": {
         "owner": "cyprienruffino",
-        "repo": "recrossable",
+        "repo": "reCrosswords",
         "type": "github"
       }
     },
@@ -180,22 +180,22 @@
         "type": "github"
       }
     },
-    "rescoreable": {
+    "rescore": {
       "flake": false,
       "locked": {
-        "lastModified": 1797879324,
-        "narHash": "sha256-rBXC1S4FEpg1CyVOJVreiX/6cQGL8ef50YAZlz5p5s0=",
+        "lastModified": 1797902450,
+        "narHash": "sha256-ub9gwVZ1IHI1kPDXR5mwRURZ9Wr09fK00zMtvBMp+nY=",
         "ref": "refs/heads/main",
-        "rev": "45ac9e1c395a5e4cd3a4768436c175aaa8e5b4e3",
-        "revCount": 96,
+        "rev": "ba0a5b9071f6a36d71abeca16d626f9a4e450c17",
+        "revCount": 97,
         "submodules": true,
         "type": "git",
-        "url": "https://github.com/cyprienruffino/reScoreable"
+        "url": "https://github.com/cyprienruffino/reScore"
       },
       "original": {
         "submodules": true,
         "type": "git",
-        "url": "https://github.com/cyprienruffino/reScoreable"
+        "url": "https://github.com/cyprienruffino/reScore"
       }
     },
     "reterm": {
@@ -251,10 +251,10 @@
         "nixpkgs-unstable": "nixpkgs-unstable",
         "reNix": "reNix",
         "rechords": "rechords",
-        "recrossable": "recrossable",
+        "recrosswords": "recrosswords",
         "remarkable-templates": "remarkable-templates",
         "renix-devtools": "renix-devtools",
-        "rescoreable": "rescoreable",
+        "rescore": "rescore",
         "reterm": "reterm",
         "sudoku": "sudoku",
         "xochitl-helpers": "xochitl-helpers"

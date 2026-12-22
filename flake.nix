@@ -16,8 +16,8 @@
     dice = { url = "git+https://github.com/cyprienruffino/remarkable-dice?submodules=1"; flake = false; };
     rechords = { url = "git+https://github.com/cyprienruffino/reChords?submodules=1"; flake = false; };
     # Verovio is a git submodule
-    rescoreable = { url = "git+https://github.com/cyprienruffino/reScoreable?submodules=1"; flake = false; };
-    recrossable = { url = "github:cyprienruffino/recrossable"; flake = false; };
+    rescore = { url = "git+https://github.com/cyprienruffino/reScore?submodules=1"; flake = false; };
+    recrosswords = { url = "github:cyprienruffino/reCrosswords"; flake = false; };
     sudoku = { url = "github:cyprienruffino/reSudoku"; flake = false; };
     # Notebook templates (hosts/chiappa)
     remarkable-templates = { url = "github:cyprienruffino/remarkable-templates"; flake = false; };

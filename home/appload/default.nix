@@ -5,8 +5,8 @@
   remarkable.appload.apps = {
     dice.src = inputs.dice;
     rechords.src = inputs.rechords;
-    rescoreable.src = inputs.rescoreable;
-    recrossable.src = inputs.recrossable;
+    rescore.src = inputs.rescore;
+    recrosswords.src = inputs.recrosswords;
     sudoku.src = inputs.sudoku;
   };
 }

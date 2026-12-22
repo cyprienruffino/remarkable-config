@@ -11,8 +11,8 @@ On both tablets:
 
 - AppLoad apps: [Dice & Life](https://github.com/cyprienruffino/remarkable-dice),
   [reChords](https://github.com/cyprienruffino/reChords),
-  [reScoreable](https://github.com/cyprienruffino/reScoreable),
-  [reCrossable](https://github.com/cyprienruffino/recrossable),
+  [reScore](https://github.com/cyprienruffino/reScore),
+  [reCrosswords](https://github.com/cyprienruffino/reCrosswords),
   [Sudoku](https://github.com/cyprienruffino/reSudoku) and
   [reTerm](https://github.com/cyprienruffino/reTerm), with its settings;
 - xovi, and the extensions AppLoad, qt-resource-rebuilder and
