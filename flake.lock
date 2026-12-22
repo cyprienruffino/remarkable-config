@@ -94,11 +94,11 @@
         "vellum": "vellum"
       },
       "locked": {
-        "lastModified": 1797945504,
-        "narHash": "sha256-QabqFALXt/A0YcWB4O65XYuVR+QTimej4RaHI7zbhbw=",
+        "lastModified": 1797968014,
+        "narHash": "sha256-8CpGIYPVhJmG7jLFMt3O+Aic4GSjZE5XeI8SqHPiQIo=",
         "owner": "cyprienruffino",
         "repo": "reNix",
-        "rev": "c59049782c6e17662dfcb77cb1d9cd2a4d089b1a",
+        "rev": "a432c19b5c819ead5106583e155103f75ca50b90",
         "type": "github"
       },
       "original": {
