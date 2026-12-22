@@ -17,8 +17,8 @@
       rm-shot = { };
       xochitl-helpers.src = inputs.xochitl-helpers;
     };
-
-    # A clock in the quick settings menu
-    patches = [ "quicksettings-clock-serif" ];
   };
+
+  # From Vellum's recipes: a clock in the quick settings menu
+  remarkable.vellum.packages = [ "quicksettings-clock-serif" ];
 }

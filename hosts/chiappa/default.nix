@@ -11,7 +11,7 @@ in
       rm-stylus = { };
       rm-pdfium = { };
     };
-    patches = [ "bluetooth-settings" "ghostbuster" ];
+    patches = [ "bluetooth-settings" ];
 
     # Notebook templates, added to xochitl's (remarkable-templates): before
     # xochitl starts with xovi, undone before it starts without
@@ -20,6 +20,9 @@ in
       pre-stock.custom-templates = "${templates}/bin/custom-templates-stop";
     };
   };
+  # From Vellum's recipes: a 5-finger gesture that clears the screen's ghosting
+  remarkable.vellum.packages = [ "ghostbuster" ];
+
   remarkable.packages.custom-templates = {
     src = inputs.remarkable-templates;
     recipe = "${inputs.remarkable-templates}/package.nix";

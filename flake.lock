@@ -90,14 +90,15 @@
     "reNix": {
       "inputs": {
         "nixpkgs": "nixpkgs",
-        "nixpkgs-qt": "nixpkgs-qt"
+        "nixpkgs-qt": "nixpkgs-qt",
+        "vellum": "vellum"
       },
       "locked": {
-        "lastModified": 1797892596,
-        "narHash": "sha256-870MJVNHvpBT8kV5qOaqT+5e6U8VL5sQXAW1w9Rrqb0=",
+        "lastModified": 1797898705,
+        "narHash": "sha256-wM0FZI/UuS5aEOPYKDscFBDV+0MGd/nHKA91d1hIxeg=",
         "owner": "cyprienruffino",
         "repo": "reNix",
-        "rev": "e8693d1a86a800060f18d6a65c1131caa64b741d",
+        "rev": "842b2f3d370146b7796229d60a6885f289394496",
         "type": "github"
       },
       "original": {
@@ -272,6 +273,22 @@
       "original": {
         "owner": "cyprienruffino",
         "repo": "reSudoku",
+        "type": "github"
+      }
+    },
+    "vellum": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797840662,
+        "narHash": "sha256-CE2/XofFu4/xKsobyev3ZxllZtiBpxd26Xe4kAsgdgY=",
+        "owner": "vellum-dev",
+        "repo": "vellum",
+        "rev": "e84555b26a4721d2e3b3d9e3ffc44c31cdbc463a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vellum-dev",
+        "repo": "vellum",
         "type": "github"
       }
     },
