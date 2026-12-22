@@ -57,8 +57,9 @@ There is no X11 or Wayland: graphical apps go through AppLoad (below).
   Restarting it (`systemctl restart xochitl`) closes the user's open
   document or app: ask first.
 - xovi loads extensions into xochitl: `~/xovi/extensions.d/`. After a
-  reboot it's started with `~/xovi/start`. A QML patch
-  (quicksettings-clock-serif) adds a clock to xochitl's quick settings.
+  reboot it's started with `~/xovi/start`, or by pressing the power button
+  three times (tripletap). A QML patch (quicksettings-clock-serif) adds a
+  clock to xochitl's quick settings, and rm-shot takes screenshots.
 - AppLoad (a xovi extension) runs the user's apps, in
   `~/xovi/exthome/appload/<app>/`: an `external.manifest.json`, then either a
   QML frontend or a native binary drawing through qtfb. Its menu's Reload
