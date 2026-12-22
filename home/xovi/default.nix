@@ -1,6 +1,7 @@
-# xovi and its extensions, from reNix's catalogue (built from their
-# upstream sources, cached by reNix's CI), and xochitl-helpers from its own
-# source (flake.nix's inputs). Each tablet adds its own in hosts/.
+# xovi, AppLoad and qt-resource-rebuilder, from reNix's catalogue (built
+# from their upstream sources, cached by reNix's CI), xochitl-helpers from
+# its own source (flake.nix's inputs), and Vellum packages from their
+# recipes. Each tablet adds its own in hosts/.
 { inputs, ... }:
 
 {
@@ -12,13 +13,11 @@
     extensions = {
       appload = { };
       qt-resource-rebuilder = { };
-      framebuffer-spy = { };
-      xovi-message-broker = { };
-      rm-shot = { };
       xochitl-helpers.src = inputs.xochitl-helpers;
     };
   };
 
-  # From Vellum's recipes: a clock in the quick settings menu
-  remarkable.vellum.packages = [ "quicksettings-clock-serif" ];
+  # From Vellum's recipes: screenshots (rm-shot), a clock in the quick
+  # settings menu
+  remarkable.vellum.packages = [ "rm-shot" "quicksettings-clock-serif" ];
 }

@@ -6,13 +6,6 @@ let
 in
 {
   remarkable.xovi = {
-    extensions = {
-      qt-command-executor = { };
-      rm-stylus = { };
-      rm-pdfium = { };
-    };
-    patches = [ "bluetooth-settings" ];
-
     # Notebook templates, added to xochitl's (remarkable-templates): before
     # xochitl starts with xovi, undone before it starts without
     scripts = {
@@ -20,8 +13,10 @@ in
       pre-stock.custom-templates = "${templates}/bin/custom-templates-stop";
     };
   };
-  # From Vellum's recipes: a 5-finger gesture that clears the screen's ghosting
-  remarkable.vellum.packages = [ "ghostbuster" ];
+  # From Vellum's recipes: the stylus buttons' events for QML (rm-stylus),
+  # xochitl's libpdfium for extensions (rm-pdfium), a Bluetooth settings
+  # page for keyboards, a 5-finger tap that refreshes the whole screen
+  remarkable.vellum.packages = [ "rm-stylus" "rm-pdfium" "bluetooth-settings" "ghostbuster" ];
 
   remarkable.packages.custom-templates = {
     src = inputs.remarkable-templates;
