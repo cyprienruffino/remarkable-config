@@ -18,6 +18,13 @@ in
   # page for keyboards, a 5-finger tap that refreshes the whole screen
   remarkable.vellum.packages = [ "rm-stylus" "rm-pdfium" "bluetooth-settings" "ghostbuster" ];
 
+  # Syncing with rmfakecloud on bob, instead of reMarkable's cloud: the
+  # rmfakecloud installer app switches between them
+  remarkable.rmfakecloud = {
+    enable = true;
+    url = "https://rmfakecloud.soup.ovh";
+  };
+
   remarkable.packages.custom-templates = {
     src = inputs.remarkable-templates;
     recipe = "${inputs.remarkable-templates}/package.nix";
