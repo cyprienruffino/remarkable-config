@@ -16,10 +16,7 @@ in
   # From Vellum's recipes: the stylus buttons' events for QML (rm-stylus),
   # xochitl's libpdfium for extensions (rm-pdfium), a Bluetooth settings
   # page for keyboards, a 5-finger tap that refreshes the whole screen
-  remarkable.vellum.packages = [
-    "rm-stylus" "rm-pdfium" "bluetooth-settings" "ghostbuster" "netsurf" "trmnl-remarkable"
-    "bandwhich" "chessmarkable" "fourcolour" "retaskable" "remarkdown" "tilem" "vnsee-qtfb" "yaft" "puzzles"
-  ];
+  remarkable.vellum.packages = [ "rm-stylus" "rm-pdfium" "bluetooth-settings" "ghostbuster" ];
 
   remarkable.packages.custom-templates = {
     src = inputs.remarkable-templates;
