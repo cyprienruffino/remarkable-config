@@ -18,7 +18,7 @@ in
   # page for keyboards, a 5-finger tap that refreshes the whole screen
   remarkable.vellum.packages = [
     "rm-stylus" "rm-pdfium" "bluetooth-settings" "ghostbuster" "netsurf" "trmnl-remarkable"
-    "bandwhich" "chessmarkable" "doomarkable" "fourcolour" "retaskable" "remarkdown" "tilem" "vnsee-qtfb" "yaft" "puzzles"
+    "bandwhich" "chessmarkable" "fourcolour" "retaskable" "remarkdown" "tilem" "vnsee-qtfb" "yaft" "puzzles"
   ];
 
   remarkable.packages.custom-templates = {
