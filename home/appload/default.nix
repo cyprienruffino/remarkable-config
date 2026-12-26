@@ -10,7 +10,10 @@
     sudoku.src = inputs.sudoku;
   };
 
-  # The time zone and keyboard layout, set from the tablet (reNix's
-  # locale-settings app)
-  remarkable.localeSettings.enable = true;
+  # The time zone (the tablets' system clock is on UTC), applied from
+  # reNix's locale-settings app
+  remarkable.localeSettings = {
+    enable = true;
+    timezone = "Europe/Paris";
+  };
 }
