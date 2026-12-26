@@ -9,4 +9,8 @@
     recrosswords.src = inputs.recrosswords;
     sudoku.src = inputs.sudoku;
   };
+
+  # The time zone and keyboard layout, set from the tablet (reNix's
+  # linux-settings app)
+  remarkable.linuxSettings.enable = true;
 }
