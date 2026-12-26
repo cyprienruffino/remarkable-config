@@ -16,4 +16,10 @@
     enable = true;
     timezone = "Europe/Paris";
   };
+
+  # reScore's scores, the same on both tablets, through reMarkable's cloud
+  remarkable.syncAnything = {
+    enable = true;
+    paths = [ ".local/share/score/scores" ];
+  };
 }
