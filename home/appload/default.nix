@@ -11,6 +11,6 @@
   };
 
   # The time zone and keyboard layout, set from the tablet (reNix's
-  # linux-settings app)
-  remarkable.linuxSettings.enable = true;
+  # locale-settings app)
+  remarkable.localeSettings.enable = true;
 }
