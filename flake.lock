@@ -157,6 +157,26 @@
         "type": "github"
       }
     },
+    "remarkable-wayland": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798673404,
+        "narHash": "sha256-jDhECA7mOBfPhZ2NMVM1YtNhU9BXOwVXSkbg8ADOmQI=",
+        "owner": "cyprienruffino",
+        "repo": "remarkable-wayland",
+        "rev": "fd6340d11d8267f0cf071cadbb7365d1e1088c02",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cyprienruffino",
+        "repo": "remarkable-wayland",
+        "type": "github"
+      }
+    },
     "remarkable-widgets": {
       "flake": false,
       "locked": {
@@ -269,6 +289,7 @@
         "rechords": "rechords",
         "recrosswords": "recrosswords",
         "remarkable-templates": "remarkable-templates",
+        "remarkable-wayland": "remarkable-wayland",
         "remarkable-widgets": "remarkable-widgets",
         "renix-devtools": "renix-devtools",
         "rescore": "rescore",
