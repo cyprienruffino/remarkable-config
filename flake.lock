@@ -160,11 +160,11 @@
     "remarkable-widgets": {
       "flake": false,
       "locked": {
-        "lastModified": 1798649835,
-        "narHash": "sha256-+FzDEHHRFTtYmtVbyAzyKKmS3Abs+bzU7pZSd8VAKU8=",
+        "lastModified": 1798650117,
+        "narHash": "sha256-t0EffjiyYFWuItZnYjWxJt2KzMhOXT6jJbjd71wc5bE=",
         "owner": "cyprienruffino",
         "repo": "remarkable-widgets",
-        "rev": "1c31083a081f16e28f8342fdddef1de388d3f68f",
+        "rev": "a4cb811ba1a68919b8e2e61ddcb2b14c187b8418",
         "type": "github"
       },
       "original": {
