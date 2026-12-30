@@ -94,11 +94,11 @@
         "vellum": "vellum"
       },
       "locked": {
-        "lastModified": 1798317143,
-        "narHash": "sha256-dKC/xwkO5dsB9XU/d0304ftFt50JoxZ+18Blxu+5jUA=",
+        "lastModified": 1798320269,
+        "narHash": "sha256-5f/96xesU9CAkCOteU7B/JUjP2xa1lP25YMZVnxgVs0=",
         "owner": "cyprienruffino",
         "repo": "reNix",
-        "rev": "426ca41285d0e4a025db144b0c9e1080452b1c76",
+        "rev": "ee43da95ec7ab13a609941d4e8efe10f8de90dd5",
         "type": "github"
       },
       "original": {
@@ -222,11 +222,11 @@
     "rewidgets": {
       "flake": false,
       "locked": {
-        "lastModified": 1798648025,
-        "narHash": "sha256-mAKPxz8si3K6StozBwXHfGnwY41VkcqujEbL8Qf9+zw=",
+        "lastModified": 1798648787,
+        "narHash": "sha256-bnqQTt9NrKle2C2IrGJK7tAKOT+LtBQO8/OhVrrS970=",
         "owner": "cyprienruffino",
         "repo": "remarkable-widgets",
-        "rev": "96e5f5f9389d3331ed49244bec1c7d9475c389c9",
+        "rev": "6eda942087653512d00774eb3bf63b89a166ccc5",
         "type": "github"
       },
       "original": {

@@ -19,9 +19,6 @@
     };
   };
 
-  # Not in reNix's binary cache: renix-deploy cross-compiles it on the PC
-  remarkable.packages.rewidgets.deploy = true;
-
   # From Vellum's recipes: screenshots (rm-shot), a clock in the quick
   # settings menu
   remarkable.vellum.packages = [ "rm-shot" "quicksettings-clock-serif" ];
