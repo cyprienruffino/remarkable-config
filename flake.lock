@@ -157,6 +157,22 @@
         "type": "github"
       }
     },
+    "remarkable-widgets": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798649835,
+        "narHash": "sha256-+FzDEHHRFTtYmtVbyAzyKKmS3Abs+bzU7pZSd8VAKU8=",
+        "owner": "cyprienruffino",
+        "repo": "remarkable-widgets",
+        "rev": "1c31083a081f16e28f8342fdddef1de388d3f68f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cyprienruffino",
+        "repo": "remarkable-widgets",
+        "type": "github"
+      }
+    },
     "renix-devtools": {
       "inputs": {
         "nixpkgs": [
@@ -219,22 +235,6 @@
         "type": "github"
       }
     },
-    "rewidgets": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1798648787,
-        "narHash": "sha256-bnqQTt9NrKle2C2IrGJK7tAKOT+LtBQO8/OhVrrS970=",
-        "owner": "cyprienruffino",
-        "repo": "remarkable-widgets",
-        "rev": "6eda942087653512d00774eb3bf63b89a166ccc5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "cyprienruffino",
-        "repo": "remarkable-widgets",
-        "type": "github"
-      }
-    },
     "rmlib-paper-pro": {
       "inputs": {
         "nixpkgs": [
@@ -269,10 +269,10 @@
         "rechords": "rechords",
         "recrosswords": "recrosswords",
         "remarkable-templates": "remarkable-templates",
+        "remarkable-widgets": "remarkable-widgets",
         "renix-devtools": "renix-devtools",
         "rescore": "rescore",
         "reterm": "reterm",
-        "rewidgets": "rewidgets",
         "sudoku": "sudoku",
         "xochitl-helpers": "xochitl-helpers"
       }
