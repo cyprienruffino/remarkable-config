@@ -219,6 +219,22 @@
         "type": "github"
       }
     },
+    "rewidgets": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798648025,
+        "narHash": "sha256-mAKPxz8si3K6StozBwXHfGnwY41VkcqujEbL8Qf9+zw=",
+        "owner": "cyprienruffino",
+        "repo": "remarkable-widgets",
+        "rev": "96e5f5f9389d3331ed49244bec1c7d9475c389c9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cyprienruffino",
+        "repo": "remarkable-widgets",
+        "type": "github"
+      }
+    },
     "rmlib-paper-pro": {
       "inputs": {
         "nixpkgs": [
@@ -256,6 +272,7 @@
         "renix-devtools": "renix-devtools",
         "rescore": "rescore",
         "reterm": "reterm",
+        "rewidgets": "rewidgets",
         "sudoku": "sudoku",
         "xochitl-helpers": "xochitl-helpers"
       }

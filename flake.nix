@@ -22,6 +22,8 @@
     # Notebook templates (hosts/chiappa)
     remarkable-templates = { url = "github:cyprienruffino/remarkable-templates"; flake = false; };
     xochitl-helpers = { url = "github:cyprienruffino/xochitl-helpers"; flake = false; };
+    # Widgets on document pages (home/xovi)
+    rewidgets = { url = "github:cyprienruffino/remarkable-widgets"; flake = false; };
     # The PC's tools, and appload-run for the tablet
     renix-devtools = {
       url = "github:cyprienruffino/reNix-devtools";
