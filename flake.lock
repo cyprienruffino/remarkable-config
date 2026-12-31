@@ -164,11 +164,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798673793,
-        "narHash": "sha256-urgeF3zX40lEOu5V2SMi3tYtf+9xHspPnkIxchxiPmU=",
+        "lastModified": 1798677148,
+        "narHash": "sha256-eSjty0EaHMzd+Tk4RzpUw2HLQxlblTPo7R226PO1BNM=",
         "owner": "cyprienruffino",
         "repo": "remarkable-wayland",
-        "rev": "fb4f0ac1f771639f5a0b71a8fbe4c23e4a7411be",
+        "rev": "7f4ce1dd7473603c4731fcd0ee0469e261bc91dc",
         "type": "github"
       },
       "original": {
@@ -242,11 +242,11 @@
         "rmlib-paper-pro": "rmlib-paper-pro"
       },
       "locked": {
-        "lastModified": 1797862217,
-        "narHash": "sha256-LeZSGxFkDAt8hP42ml4/PAIsVSSYUZgvNqZ+1NMLvSA=",
+        "lastModified": 1798677197,
+        "narHash": "sha256-LwFcVFf+aeFmO7DGIab3rvgpxpYFOCj2kIX05LKa4wU=",
         "owner": "cyprienruffino",
         "repo": "reTerm",
-        "rev": "94a9c764c0f776fd984aa33a0565d9be383b5f29",
+        "rev": "2a408da74c96275b5cec061b29825c891c617021",
         "type": "github"
       },
       "original": {
@@ -263,11 +263,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797769058,
-        "narHash": "sha256-imgdD4LKhjKSHuabCwSWMOJlT9n55H0vcDRE6SFK+q4=",
+        "lastModified": 1798677177,
+        "narHash": "sha256-mddRdpyzKqJsr9Y9tTZ6sCEFXZQtdPmnkqz20Jd25CE=",
         "owner": "cyprienruffino",
         "repo": "rMlib-Paper-Pro",
-        "rev": "b0544864fea4565e69def5d130f70522b6ece521",
+        "rev": "d4aaed7214e2ffb6a22b7a5a54a0fd6d74321bd3",
         "type": "github"
       },
       "original": {
