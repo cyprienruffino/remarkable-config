@@ -6,7 +6,8 @@
     enable = true;
     # ~/.config/reterm/config.toml
     settings = {
-      layout = "qwerty";
+      # AppLoad's on-screen keyboard (title bar button), not reTerm's
+      layout = "none";
       keymap = "auto";
       auto-rotate = true;
       rotation = "none";
