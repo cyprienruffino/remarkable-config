@@ -7,12 +7,6 @@
 {
   programs.remarkable-wayland = {
     enable = true;
-    apps = {
-      gtk-demo = {
-        name = "GTK demo";
-        command = [ "${pkgs.gtk4.dev}/bin/gtk4-demo" ];
-      };
-    };
   };
 
   # GUI apps in the profile: the launcher lists them, reTerm's shell runs
