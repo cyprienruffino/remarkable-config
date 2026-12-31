@@ -8,16 +8,16 @@
   programs.remarkable-wayland = {
     enable = true;
     apps = {
-      featherpad = {
-        name = "FeatherPad";
-        command = [ "${pkgs.featherpad}/bin/featherpad" ];
-      };
       gtk-demo = {
         name = "GTK demo";
         command = [ "${pkgs.gtk4.dev}/bin/gtk4-demo" ];
       };
     };
   };
+
+  # GUI apps in the profile: the launcher lists them, reTerm's shell runs
+  # them by name
+  home.packages = [ pkgs.featherpad ];
 
   # Not in reNix's binary cache: renix-deploy cross-compiles them on the PC
   remarkable.packages.remarkable-wayland.deploy = true;
