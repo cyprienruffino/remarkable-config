@@ -1,9 +1,9 @@
 # My reMarkable tablets
 
-The configuration of my reMarkable Paper Pro and Paper Pro Move, with
-[reNix](https://github.com/cyprienruffino/reNix): everything added to the
-tablets beyond reMarkable's own software, from Nix. It can serve as an
-example of a reNix configuration.
+The configuration of my own reMarkable Paper Pro and Paper Pro Move, with
+[reNix](https://github.com/cyprienruffino/reNix). It's a personal setup,
+shared as an example of a reNix configuration. To install any of these
+apps yourself, follow its own README: most install without reNix.
 
 ## What's in it
 
@@ -13,23 +13,29 @@ On both tablets:
   [reChords](https://github.com/cyprienruffino/reChords),
   [reScore](https://github.com/cyprienruffino/reScore),
   [reCrosswords](https://github.com/cyprienruffino/reCrosswords),
-  [Sudoku](https://github.com/cyprienruffino/reSudoku) and
-  [reTerm](https://github.com/cyprienruffino/reTerm), with its settings;
-- xovi, and the extensions AppLoad, qt-resource-rebuilder and
-  [xochitl-helpers](https://github.com/cyprienruffino/xochitl-helpers);
-- from Vellum's recipes: tripletap, rm-shot (with framebuffer-spy and
-  xovi-message-broker), and the quicksettings-clock-serif QML patch, a
-  clock in the quick settings menu;
-- the shell's time zone.
+  [Sudoku](https://github.com/cyprienruffino/reSudoku),
+  [reTerm](https://github.com/cyprienruffino/reTerm) with its settings, and
+  [Locale settings](https://github.com/cyprienruffino/locale-settings)
+  with my time zone;
+- [remarkable-wayland](https://github.com/cyprienruffino/remarkable-wayland),
+  with FeatherPad;
+- [remarkable-sync-anything](https://github.com/cyprienruffino/remarkable-sync-anything),
+  syncing reScore's scores;
+- xovi, and the extensions AppLoad, qt-resource-rebuilder,
+  [xochitl-helpers](https://github.com/cyprienruffino/xochitl-helpers) and
+  [remarkable-widgets](https://github.com/cyprienruffino/remarkable-widgets);
+- from Vellum's recipes: tripletap, rm-shot, and the
+  quicksettings-clock-serif QML patch, a clock in the quick settings menu.
 
 On the Paper Pro, a development machine: git, OpenSSH, a C/C++ toolchain,
 Claude Code (from nixpkgs-unstable) with instructions about the tablet
 ([AGENTS.md](hosts/ferrari/AGENTS.md)), and `appload-run` from
 [reNix-devtools](https://github.com/cyprienruffino/reNix-devtools).
 
-On the Paper Pro Move, from Vellum's recipes: the rm-stylus and rm-pdfium
-extensions, the bluetooth-settings (with qt-command-executor) and
-ghostbuster QML patches; and my
+On the Paper Pro Move: the
+[rmfakecloud installer](https://github.com/cyprienruffino/rmfakecloud-installer);
+from Vellum's recipes, the rm-stylus and rm-pdfium extensions, and the
+bluetooth-settings and ghostbuster QML patches; and my
 [notebook templates](https://github.com/cyprienruffino/remarkable-templates).
 
 ## Layout
