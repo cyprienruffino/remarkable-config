@@ -36,13 +36,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     # GUI apps in AppLoad, with its module (home/wayland)
-    remarkable-wayland = {
-      url = "github:cyprienruffino/remarkable-wayland";
+    remarkable-wayland-appload = {
+      url = "github:cyprienruffino/remarkable-wayland-appload";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
-  outputs = { nixpkgs, nixpkgs-unstable, home-manager, reNix, reterm, remarkable-wayland, ... }@inputs:
+  outputs = { nixpkgs, nixpkgs-unstable, home-manager, reNix, reterm, remarkable-wayland-appload, ... }@inputs:
     let
       pkgs = nixpkgs.legacyPackages.aarch64-linux;
       pkgsUnstable = import nixpkgs-unstable {
@@ -51,14 +51,14 @@
       };
 
       # A tablet's configuration: reNix's modules, reTerm's,
-      # remarkable-wayland's, everything in home/, and the tablet's own modules
+      # remarkable-wayland-appload's, everything in home/, and the tablet's own modules
       tablet = modules: home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
         extraSpecialArgs = { inherit reNix inputs pkgsUnstable; };
         modules = [
           reNix.homeModules.default
           reterm.homeModules.default
-          remarkable-wayland.homeModules.default
+          remarkable-wayland-appload.homeModules.default
           ./home
         ] ++ modules;
       };

@@ -17,7 +17,7 @@ On both tablets:
   [reTerm](https://github.com/cyprienruffino/reTerm) with its settings, and
   [Locale settings](https://github.com/cyprienruffino/locale-settings)
   with my time zone;
-- [remarkable-wayland](https://github.com/cyprienruffino/remarkable-wayland),
+- [remarkable-wayland-appload](https://github.com/cyprienruffino/remarkable-wayland-appload),
   with FeatherPad;
 - [remarkable-sync-anything](https://github.com/cyprienruffino/remarkable-sync-anything),
   syncing reScore's scores;

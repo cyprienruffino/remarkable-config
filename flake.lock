@@ -3,11 +3,11 @@
     "dice": {
       "flake": false,
       "locked": {
-        "lastModified": 1798833652,
-        "narHash": "sha256-Lm/2T2ZgRjFoqGZk64kZobVjmHtrlIEQsxM540Zlt7M=",
+        "lastModified": 1798855278,
+        "narHash": "sha256-NX6acJZzKn4ih1R8WuQGpGV/0YIb7QM6cx9G+bjxky0=",
         "ref": "refs/heads/main",
-        "rev": "991a22ea7f83093c2c67e974e2d2256d9cb239ed",
-        "revCount": 30,
+        "rev": "6a7ae4a3b2f4ac5c78b15dee2b3d879f790628e2",
+        "revCount": 31,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/cyprienruffino/remarkable-dice"
@@ -157,23 +157,23 @@
         "type": "github"
       }
     },
-    "remarkable-wayland": {
+    "remarkable-wayland-appload": {
       "inputs": {
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1798853260,
-        "narHash": "sha256-ZD4XVyRexP89+r1nM4VoVLb/vyuPnGvso2gaguQRvz0=",
+        "lastModified": 1798888498,
+        "narHash": "sha256-78B9lAEPQs6sOTpAFZPHVNt9Jp6HmZnjxYQv96+HaoU=",
         "owner": "cyprienruffino",
-        "repo": "remarkable-wayland",
-        "rev": "341ed061f68aa140c8edb8c8e4cb6919cb953576",
+        "repo": "remarkable-wayland-appload",
+        "rev": "f5478df1683dc3d98536a6b15b63288454dc3e09",
         "type": "github"
       },
       "original": {
         "owner": "cyprienruffino",
-        "repo": "remarkable-wayland",
+        "repo": "remarkable-wayland-appload",
         "type": "github"
       }
     },
@@ -219,11 +219,11 @@
     "rescore": {
       "flake": false,
       "locked": {
-        "lastModified": 1798834449,
-        "narHash": "sha256-3oKwNGQaPVmAwvVdb2Y4vw0iYBM80Ol/TTVVYtG5yTQ=",
+        "lastModified": 1798855275,
+        "narHash": "sha256-jKiuZWsHNKjKgkSxG5kMXZOD2SR58XOEKsrrOk5CmRQ=",
         "ref": "refs/heads/main",
-        "rev": "26fe211cc4d431f39242f29a4df88f67879c2c50",
-        "revCount": 99,
+        "rev": "09b10e2fbb623612edf79d7478407df180d40c23",
+        "revCount": 100,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/cyprienruffino/reScore"
@@ -289,7 +289,7 @@
         "rechords": "rechords",
         "recrosswords": "recrosswords",
         "remarkable-templates": "remarkable-templates",
-        "remarkable-wayland": "remarkable-wayland",
+        "remarkable-wayland-appload": "remarkable-wayland-appload",
         "remarkable-widgets": "remarkable-widgets",
         "renix-devtools": "renix-devtools",
         "rescore": "rescore",
