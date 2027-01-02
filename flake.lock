@@ -164,11 +164,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798849291,
-        "narHash": "sha256-C/nLhPUj7YSzz2O2eyz3n77NrWNT0K4ZLoMcxgvt9rM=",
+        "lastModified": 1798853260,
+        "narHash": "sha256-ZD4XVyRexP89+r1nM4VoVLb/vyuPnGvso2gaguQRvz0=",
         "owner": "cyprienruffino",
         "repo": "remarkable-wayland",
-        "rev": "59845d37f59c384ce39220de324a4948c3dec662",
+        "rev": "341ed061f68aa140c8edb8c8e4cb6919cb953576",
         "type": "github"
       },
       "original": {
